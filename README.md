@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello, I'm Nirvijna! 👋
 
-<!--
-**nirvijna/Nirvijna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year B.Tech Computer Science and Engineering Student.
 
-Here are some ideas to get you started:
+### About Me
+- 🌱 Learning Python and programming fundamentals.
+- 💻 Exploring Software Development and Artificial Intelligence.
+- 🚀 Interested in building practical projects.
+- 🎯 Working towards becoming a skilled software developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills I'm Learning
+- Python Programming
+- Git and GitHub
+- Problem Solving
+- Data Structures and Algorithms
+- Artificial Intelligence
+
+### My Goals
+To Develop Practical Coding Skills, Build Useful Projects and Explore Opportunities in Technology.
+
+### Connect With Me
+[LinkedIn](https://www.linkedin.com/in/nirvijna/)
+
+Thanks for visiting my GitHub profile! 😊
